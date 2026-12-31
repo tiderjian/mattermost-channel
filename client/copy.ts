@@ -1,0 +1,53 @@
+/** Mattermost 选项卡中文文案（单一来源：UI 与状态标签共用）。 */
+import type { MattermostBindingStatus } from './types';
+
+export const MATTERMOST_STATUS_LABELS: Record<MattermostBindingStatus, string> = {
+  connected: '已连接',
+  connecting: '连接中',
+  authenticating: '认证中',
+  reconnecting: '重连中',
+  auth_failed: '认证失败（Token 被拒）',
+  error: '错误',
+  unconfigured: '未配置',
+  stopped: '已停止',
+};
+
+export const MATTERMOST_COPY = {
+  tabLabel: 'Mattermost',
+  loading: '加载中…',
+  retry: '重试',
+  scopeDenied: '该 Mattermost 插件未对本 Bot 启用',
+  requestFailed: '请求失败',
+  unpairedHeading: '配对 Mattermost Bot',
+  unpairedGuide:
+    '在 Mattermost 里打开「系统控制台 → 集成 → Bot 账号 → 新建 Bot」，复制生成的 Access Token，粘贴到下方完成配对。',
+  tokenLabel: 'Mattermost Bot Access Token',
+  tokenPlaceholder: '粘贴 Access Token',
+  pairAction: '配对并连接',
+  pairPending: '配对中…',
+  pairedHeading: 'Mattermost 配对状态',
+  botAccountLabel: 'Mattermost Bot',
+  statusLabel: '连接状态',
+  reconnectAction: '重新连接',
+  reconnectPending: '重连中…',
+  unpairAction: '解除配对',
+  unpairConfirmAction: '确认解除配对',
+  unpairPending: '解除中…',
+  cancelAction: '取消',
+  emptyValue: '—',
+  settingsHeading: 'Mattermost 设置',
+  serverUrlFieldLabel: 'Mattermost 服务器地址',
+  serverUrlFieldPlaceholder: 'http://mattermost.example.com',
+  replyInThreadLabel: '频道消息在回复线程中回复',
+  allowChannelIdsLabel: '允许的 Mattermost 频道 ID',
+  allowChannelIdsPlaceholder: '逗号或空格分隔，留空表示不限',
+  allowedUserIdsLabel: '允许的 Mattermost 用户 ID',
+  allowedUserIdsPlaceholder: '逗号或空格分隔，留空表示不限',
+  catchUpOnReconnectLabel: '重连后补拉离线消息',
+  maxMessageCharsLabel: '单条回复最大字符数',
+  maxMessageCharsPlaceholder: '200–16000',
+  saveAction: '保存设置',
+  savePending: '保存中…',
+  saveSuccess: '设置已保存',
+  serverUrlRequiredHint: '请先填写并保存 Mattermost 服务器地址',
+} as const;

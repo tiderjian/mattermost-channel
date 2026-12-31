@@ -1,0 +1,9 @@
+{
+  "id": "mattermost-channel",
+  "name": "Mattermost 渠道",
+  "version": "0.2.0",
+  "description": "Mattermost 双向 Bot 绑定：用 Mattermost Bot 账号的 WebSocket 事件把频道/私聊消息送入 pi-bot Bot，并把 Bot 回复经 REST 发回原频道或线程（不依赖 Outgoing Webhook 与外置中转）。所有配置在 Bot 设置 → Mattermost 页签按 Bot 单独保存。",
+  "entry": "index.ts",
+  "clientEntry": "client.tsx",
+  "inject": ["channels", "secrets", "storage", "http", "plugins", "logger"]
+}
